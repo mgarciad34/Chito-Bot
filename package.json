@@ -1,7 +1,7 @@
 {
   "name": "chito-bot",
   "version": "1.0.0",
-  "description": "",
+  "description": "Bot de Discord para gestionar un servidor de forma automática: moderación, verificación, anti-raid, tickets y música",
   "keywords": [],
   "homepage": "https://github.com/mgarciad34/Chito-Bot#readme",
   "bugs": {
@@ -14,15 +14,30 @@
   "license": "ISC",
   "author": "Manuel Garcia",
   "type": "commonjs",
-  "main": "index.js",
+  "main": "src/index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node src/index.js",
+    "deploy": "node src/deploy-commands.js",
+    "lint": "eslint src"
   },
   "dependencies": {
-    "discord.js": "^14.25.1"
+    "@discord-player/extractor": "^7.2.0",
+    "@snazzah/davey": "^0.1.12",
+    "bgutils-js": "^4.0.3",
+    "discord-player": "^7.2.0",
+    "discord-player-youtubei": "^3.1.0",
+    "discord.js": "^14.28.1",
+    "dotenv": "^18.0.10",
+    "ffmpeg-static": "^5.3.0",
+    "googlevideo": "^4.1.1",
+    "mediaplex": "^1.0.0",
+    "simple-ytdl-core": "^1.2.2"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "eslint": "^10.0.3"
+  },
+  "engines": {
+    "node": ">=22.12.0"
   }
 }
